@@ -28,7 +28,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "numpy>=2.0.0, <2.3.0",
+    "numpy>=2.0.0, <2.6.0",
     "scipy>=1.15.0",
     "pandas>=2.2.0",
     "pvlib>=0.11.0",
